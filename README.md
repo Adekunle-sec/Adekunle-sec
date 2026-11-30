@@ -29,13 +29,13 @@ Through hands-on operational assignments at **Halisans Technologies**, I have de
 
 **Role:** Cybersecurity Analyst (SOC, IAM & GRC)  
 **Period:** 2026 – Present  
-**Environment:** Cybersecurity Operations, Identity Governance & Risk Management
+**Environment:** Enterprise Cybersecurity Operations, Identity Governance & Threat Analysis
 
 ### Core Operational Responsibilities by Domain:
 
 #### 🛡️ Security Operations Center (SOC) & SIEM
-- **Event vs. Alert vs. Incident Triage:** Standardized triage methodologies distinguishing baseline telemetry events from automated system alerts and confirmed security incidents requiring containment.
-- **SIEM & XDR Defense-in-Depth:** Correlated tactical endpoint detections in Microsoft Defender XDR with enterprise surveillance feeds across Microsoft Sentinel, Splunk, and Linux servers.
+- **Event vs. Alert vs. Incident Triage:** Standardized enterprise triage methodologies distinguishing baseline telemetry events from automated system alerts and confirmed security incidents requiring containment.
+- **SIEM & XDR Defense-in-Depth:** Correlated tactical endpoint detections in Microsoft Defender XDR with centralized enterprise surveillance feeds across Microsoft Sentinel, Splunk, and Linux servers.
 - **Multi-OS Device Onboarding (Azure Arc & AMA):** Deployed Azure Arc onboarding scripts (`OnboardAzureArc.sh` / `OnboardAzureArc.ps1`), verified agent telemetry with `azcmagent show`, and configured Data Collection Rules (DCR) via XPath filtering (`EventID 4624, 4625, 4740`).
 - **Authentication & Kerberos Analysis:** Analyzed Kerberos ticket-granting security mechanics (AS authentication, TGT issuance, TGS ticket exchange), investigating brute-force and password spraying attacks.
 - **Custom Indicator Blocking & SOAR:** Added malicious file hashes directly to Microsoft Defender custom block lists (`Indicators -> File hashes -> Block execution`) and built automated Logic App playbooks for instant host isolation.
@@ -46,12 +46,16 @@ Through hands-on operational assignments at **Halisans Technologies**, I have de
 - **Administrative Role Segregation:** Configured granular role permissions in Microsoft Defender XDR (`Defender -> config -> permission -> roles`) isolating SOC Manager, SOC Tier 1, and SOC Tier 2 duties; provisioned Sentinel Resource Group IAM permissions.
 - **Identity Governance & JML Lifecycle:** Managed Jira Service Desk account provisioning, department group assignments, automated Defender incident email notifications (aligned with **ISO 27001 Control A5.18**), and quarterly access recertifications.
 
-#### 📋 Governance, Risk & Compliance (GRC) & Audit Readiness
+#### 📋 Governance, Risk & Compliance (GRC) & Third-Party Risk
 - **Third-Party Risk Management (TPRM):** Conducted full vendor security due diligence for CloudVault SaaS onboarding; audited SOC 2 Type II, ISO 27001 certificates, and penetration tests; constructed 5×5 inherent/residual risk registers and executive approval memos.
 - **Enterprise Risk Assessment:** Maintained operational risk registers evaluating threats, likelihood, and business impact to compute inherent and residual risk ratings.
 - **ISO/IEC 27001:2022 Control Assessments:** Mapped technical operations against Annex A controls, including Control A5.7 (Threat Intelligence), Control A5.18 (Access Rights), and Controls A8.15 & A8.16 (Logging & Monitoring).
 - **Audit Evidence Delivery:** Packaged auditable proof of user creation, group memberships, and role assignments, validating compliance against organizational governance rules.
 - **Policy & Procedure Development:** Formulated access control, acceptable use, and incident response governance documentation.
+
+#### 🚀 Application Security & Threat Modeling
+- **OWASP STRIDE Decomposition:** Conducted end-to-end architectural threat modeling on the Student Login Portal using OWASP Threat Dragon v2.6.2, mapping 3 core processes across trust boundaries.
+- **Quantitative Risk Registers:** Developed 1,000-row risk registers with CVSS v3.1 scoring, remediation SLAs, and control mapping across ISO 27001:2022 and NIST SP 800-53 Rev 5.
 
 #### 🕵️ Threat Intelligence & Security Analysis
 - **IOA vs. IOC Threat Hunting:** Hunted for pre-attack behavioral indicators of attack (IOAs) and post-incident indicators of compromise (IOCs: IPs, SHA-256 hashes, domains, DKIM/DMARC/SPF anomalies).
@@ -109,10 +113,28 @@ Every case study across my repositories is strictly my personal experience:
    - Technical Limitations & Lessons Learned
 
 ---
-## 🎓 Certifications
 
+## 🎓 Education & Certifications
 
-## Professional Development
+### 🏛️ Academic Education
+* **Bachelor of Science (B.Sc.) in Computer Science** — *Completed*
+* **National Diploma (ND) in Computer Engineering** — *Completed*
+
+### 📜 Professional Industry Certifications
+* **CompTIA Security+ (SY0-701)** — `In View / Candidate`  
+  *Core security operations, threat vectors, enterprise network architecture, cryptographic controls, risk mitigation, and incident response.*
+* **CompTIA Network+ (N10-008/009)** — `In View / Candidate`  
+  *Enterprise networking concepts, OSI & TCP/IP stack, routing & switching, subnetting, network security, and infrastructure troubleshooting.*
+* **Microsoft Certified: Security Operations Analyst Associate (SC-200)** — `In View / Prepared`  
+  *Threat mitigation using Microsoft Defender XDR, Microsoft Sentinel SIEM/SOAR incident management, and advanced KQL threat hunting.*
+* **Microsoft Certified: Identity and Access Administrator Associate (SC-300)** — `In View / Prepared`  
+  *Microsoft Entra ID administration, Conditional Access, SAML 2.0 / OIDC federation, PIM/PAM, and Identity Governance.*
+* **Qualys Certified Specialist: Vulnerability Management** — `In View / Candidate`  
+  *Asset discovery, vulnerability prioritization, remediation lifecycle tracking, and continuous compliance monitoring.*
+
+---
+
+## 🚀 Professional Development
 
 ### Industry Frameworks & Standards:
 * **MITRE ATT&CK Enterprise Matrix v14**: Threat modeling, technique decomposition, and detection engineering (T1190, T1566).
