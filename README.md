@@ -109,10 +109,10 @@ Every case study across my repositories is strictly my personal experience:
    - Technical Limitations & Lessons Learned
 
 ---
-### 🎓 Certifications
+## 🎓 Certifications
 
 
-### Professional Development
+## Professional Development
 
 ### Industry Frameworks & Standards:
 * **MITRE ATT&CK Enterprise Matrix v14**: Threat modeling, technique decomposition, and detection engineering (T1190, T1566).
